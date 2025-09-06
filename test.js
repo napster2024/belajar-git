@@ -1,1 +1,1 @@
-console.log("Ini file test");
+console.log('Ini file test');
